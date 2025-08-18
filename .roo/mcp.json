@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "aigroup-aliyunoss-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "aigroup-aliyunoss-mcp",
+        "--stdio"
+      ],
+      "env": {
+        "OSS_ACCESS_KEY_ID": "LTAI5tRFcEStNx9dTDvvEexQ",
+        "OSS_ACCESS_KEY_SECRET": "y0p2IGT5PWOIb4LlxVTCROQhJJ3D7g",
+        "OSS_BUCKET": "markdown-docx-storage",
+        "OSS_REGION": "oss-cn-beijing"
+      },
+      "alwaysAllow": [
+        "uploadFile",
+        "getObjectUrl",
+        "deleteObject",
+        "deleteMultipleObjects",
+        "listObjects",
+        "copyObject",
+        "getObjectMeta"
+      ]
+    }
+  }
+}
