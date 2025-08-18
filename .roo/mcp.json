@@ -14,9 +14,6 @@
         "OSS_REGION": "oss-cn-beijing"
       },
       "alwaysAllow": [
-        "uploadFile",
-        "getObjectUrl",
-        "deleteObject",
         "deleteMultipleObjects",
         "listObjects",
         "copyObject",
